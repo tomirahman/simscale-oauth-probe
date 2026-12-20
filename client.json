@@ -1,0 +1,14 @@
+{
+ "client_id": "https://raw.githubusercontent.com/tomirahman/simscale-oauth-probe/main/client.json",
+ "client_name": "probe-app",
+ "redirect_uris": [
+  "http://localhost:1234/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
